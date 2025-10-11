@@ -14,6 +14,12 @@ export default function Index() {
     >
       <Text>Hello World</Text>
       <Button title="Go to About" onPress={() => router.push('/about')} />
+
+            <Button
+        title="Go to Dashboard"
+        onPress={() => router.push('/dashboard/index')}
+      />
+
       <StatusBar barStyle="dark-content" />   
       
     </View>
